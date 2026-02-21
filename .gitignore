@@ -1,6 +1,3 @@
-# Dataset (too large for GitHub — download separately)
-*.csv
-
 # Python
 __pycache__/
 *.py[cod]
